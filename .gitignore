@@ -1,0 +1,20 @@
+# Unreal Engine generated files
+/Binaries/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/Plugins/**/Intermediate/
+/Content/Developers/
+
+# Generated IDE project files and local settings
+/.vs/
+/.idea/
+/*.sln
+/*.slnx
+/*.VC.db
+/*.VC.opendb
+/*.code-workspace
+
+# OS-generated files
+.DS_Store
+Thumbs.db
