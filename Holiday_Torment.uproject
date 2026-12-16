@@ -1,22 +1,89 @@
 {
 	"FileVersion": 3,
 	"EngineAssociation": "5.9",
+	"Category": "",
+	"Description": "",
 	"Plugins": [
-		{ "Name": "ModelContextProtocol", "Enabled": true, "TargetAllowList": ["Editor"] },
-		{ "Name": "AllToolsets", "Enabled": true, "TargetAllowList": ["Editor"] },
-		{ "Name": "AIAssistant", "Enabled": true, "TargetAllowList": ["Editor"] },
-		{ "Name": "AndroidFileServer", "Enabled": false },
-		{ "Name": "Bridge", "Enabled": false },
-		{ "Name": "ChaosInsights", "Enabled": false },
-		{ "Name": "ChaosNiagara", "Enabled": false },
-		{ "Name": "ChaosVD", "Enabled": false },
-		{ "Name": "ControlRigModules", "Enabled": false },
-		{ "Name": "DatasmithContent", "Enabled": false },
-		{ "Name": "FullBodyIK", "Enabled": true },
-		{ "Name": "GameplayStateTree", "Enabled": false },
-		{ "Name": "IKRig", "Enabled": true },
-		{ "Name": "MetaHumanSDK", "Enabled": false },
-		{ "Name": "NNEDenoiser", "Enabled": false },
-		{ "Name": "OnlineSubsystemNull", "Enabled": false }
+		{
+			"Name": "ModelContextProtocol",
+			"Enabled": true,
+			"TargetAllowList": [
+				"Editor"
+			]
+		},
+		{
+			"Name": "AllToolsets",
+			"Enabled": true,
+			"TargetAllowList": [
+				"Editor"
+			]
+		},
+		{
+			"Name": "AIAssistant",
+			"Enabled": true,
+			"TargetAllowList": [
+				"Editor"
+			]
+		},
+		{
+			"Name": "AndroidFileServer",
+			"Enabled": false
+		},
+		{
+			"Name": "Bridge",
+			"Enabled": false
+		},
+		{
+			"Name": "ChaosInsights",
+			"Enabled": false
+		},
+		{
+			"Name": "ChaosNiagara",
+			"Enabled": false
+		},
+		{
+			"Name": "ChaosVD",
+			"Enabled": false
+		},
+		{
+			"Name": "ControlRigModules",
+			"Enabled": false
+		},
+		{
+			"Name": "DatasmithContent",
+			"Enabled": false
+		},
+		{
+			"Name": "FullBodyIK",
+			"Enabled": true
+		},
+		{
+			"Name": "GameplayStateTree",
+			"Enabled": false
+		},
+		{
+			"Name": "IKRig",
+			"Enabled": true
+		},
+		{
+			"Name": "MetaHumanSDK",
+			"Enabled": false
+		},
+		{
+			"Name": "NNEDenoiser",
+			"Enabled": false
+		},
+		{
+			"Name": "OnlineSubsystemNull",
+			"Enabled": false
+		},
+		{
+			"Name": "SunPosition",
+			"Enabled": true
+		},
+		{
+			"Name": "HDRIBackdrop",
+			"Enabled": true
+		}
 	]
 }
